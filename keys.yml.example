@@ -1,0 +1,64 @@
+# 🌍 Akhilesh's Language Learning Companion - API Keys Example
+# 
+# IMPORTANT: This is an EXAMPLE file. Do NOT put your actual API keys here!
+# 
+# To use this application:
+# 1. Copy this file to `keys.yml`
+# 2. Replace "YOUR_API_KEY_HERE" with your actual Gemini API key
+# 3. Never commit the actual `keys.yml` file to version control
+#
+# Get your Gemini API key from: https://makersuite.google.com/app/apikey
+
+gemini:
+  api_key: "YOUR_API_KEY_HERE"
+
+# ===========================================
+# 🔐 SECURITY NOTES
+# ===========================================
+#
+# ⚠️  NEVER commit your actual API keys to Git!
+# ⚠️  The real `keys.yml` file is already in .gitignore
+# ⚠️  If you accidentally commit API keys, regenerate them immediately
+#
+# ===========================================
+# 🚀 SETUP INSTRUCTIONS
+# ===========================================
+#
+# 1. Get your Gemini API key:
+#    - Go to https://makersuite.google.com/app/apikey
+#    - Create a new API key
+#    - Copy the key
+#
+# 2. Create your keys.yml file:
+#    - Copy this example: cp keys.yml.example keys.yml
+#    - Edit keys.yml and replace "YOUR_API_KEY_HERE" with your actual key
+#
+# 3. Run the application:
+#    - python companion.py -k keys.yml
+#
+# ===========================================
+# 📚 ADDITIONAL API KEYS (Future Use)
+# ===========================================
+#
+# If you add other APIs in the future, add them here:
+#
+# openai:
+#   api_key: "YOUR_OPENAI_API_KEY_HERE"
+#
+# google_cloud:
+#   credentials_file: "path/to/credentials.json"
+#
+# azure:
+#   api_key: "YOUR_AZURE_API_KEY_HERE"
+#   endpoint: "YOUR_AZURE_ENDPOINT_HERE"
+#
+# ===========================================
+# 🔧 ENVIRONMENT VARIABLES (Alternative)
+# ===========================================
+#
+# You can also use environment variables instead of this file:
+#
+# export GEMINI_API_KEY="your_actual_api_key_here"
+# python companion.py
+#
+# ===========================================

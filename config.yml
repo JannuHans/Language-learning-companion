@@ -1,0 +1,18 @@
+behavior:
+  auto_send_recording: false
+bot:
+  gender: male
+  image: /static/bots_profile/james.png
+  name: James
+  voice: en-US-Standard-A
+language:
+  learning: en
+  level: intermediate
+  native: en
+model:
+  name: gemini-1.5-pro
+  temperature: 0.8
+user:
+  gender: Male
+  image: https://avatars.githubusercontent.com/u/15704705?s=48&v=4
+  name: Akhilesh
